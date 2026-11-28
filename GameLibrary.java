@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Arrays;
 /**
  * Write a description of class GameLibrary here.
  *
@@ -16,8 +17,8 @@ public class GameLibrary
      */
     public GameLibrary()
     {
-        Platform[] platforms = {Platform.PC, Platform.CONSOLE, Platform.MOBILE};
-        library.add(new Game("Minecraft", AgeRating.E10, platforms, Genre.SANDBOX));
+        library = new ArrayList<>();
+        gameSessions = new ArrayList<>();
     }
 
     /**
@@ -28,7 +29,7 @@ public class GameLibrary
      */
     public void printLibraryDetails()
     {
-        
+        System.out.println(library);
     }
     
     public void listAllGames() 
@@ -38,10 +39,18 @@ public class GameLibrary
     
     public ArrayList<Game> listTopRatedGames() 
     {
-        
+        return library; //Temp until coded
     }
     
     public void addGame(Game game) {
         library.add(game);
+    }
+    
+    public void addTestGames() {
+        //Temporary until fix is found
+        Platform[] platforms = {Platform.PC, Platform.CONSOLE, Platform.MOBILE};
+        library.add(new Game("Minecraft", AgeRating.E10, platforms, Genre.SANDBOX));
+        Platform[] platform = {Platform.PC, Platform.CONSOLE};
+        library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, platform, Genre.ADVENTURE));
     }
 }

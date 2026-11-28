@@ -7,7 +7,7 @@
  */
 public class MMO extends Game
 {
-    String numOfPlayers;
+    String server;
 
     /**
      * Constructor for objects of class MMO
@@ -15,7 +15,7 @@ public class MMO extends Game
     public MMO(String title, AgeRating ageRating, Platform[] platforms, Genre genres)
     {
         super(title, ageRating, platforms, genres);
-        numOfPlayers = "5000+";
+        server = "America";
     }
 
     /**

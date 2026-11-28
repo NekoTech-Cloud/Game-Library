@@ -44,7 +44,23 @@ public class Game
         return genre;
     }
     
+    public String printPlatforms() {
+        String platformString = "";
+        if (platforms == null) {
+            return platformString;
+        }
+        for (Platform platform : platforms) {
+            platformString += platform + ", ";
+        }
+        return platformString.trim();
+    }
+    
     public void addRating(int rating) {
         ratings.add(rating);
+    }
+
+    @Override
+    public String toString() {
+        return title + " | " + ageRating + " | " + printPlatforms() + " | " + genre;
     }
 }
