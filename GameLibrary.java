@@ -49,10 +49,7 @@ public class GameLibrary
     }
     
     public void addTestGames() {
-        //Temporary until fix is found
-        Platform[] platforms = {Platform.PC, Platform.CONSOLE, Platform.MOBILE};
-        library.add(new Game("Minecraft", AgeRating.E10, platforms, Genre.SANDBOX));
-        Platform[] platform = {Platform.PC, Platform.CONSOLE};
-        library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, platform, Genre.ADVENTURE));
+        library.add(new Game("Minecraft", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE, Platform.MOBILE}, Genre.SANDBOX));
+        library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
     }
 }
