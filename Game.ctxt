@@ -1,19 +1,27 @@
 #BlueJ class context
-#Wed Dec 02 21:46:43 EST 2026
+#Wed Dec 02 22:03:38 EST 2026
 comment0.target=Game
 comment0.text=\r\n Write a description of class Game here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
 comment1.params=title ageRating platforms genre
 comment1.target=Game(java.lang.String, AgeRating, Platform[], Genre)
 comment1.text=\r\n Constructor for objects of class Game\r\n
-comment2.target=java.lang.String getTitle()
-comment2.text=\r\n An example of a method - replace this comment with your own\r\n\r\n
-comment3.target=AgeRating getAgeRating()
-comment4.target=Platform[] getPlatforms()
-comment5.target=Genre getGenre()
-comment6.target=java.lang.String printPlatforms()
-comment7.params=rating
-comment7.target=void addRating(int)
-comment8.target=java.lang.String toString()
-comment9.params=obj
-comment9.target=boolean equals(java.lang.Object)
-numComments=10
+comment10.target=Genre getGenre()
+comment11.params=title
+comment11.target=void setTitle(java.lang.String)
+comment12.params=agerRating
+comment12.target=void setAgeRating(AgeRating)
+comment13.params=platforms
+comment13.target=void setPlatforms(Platform[])
+comment14.params=genre
+comment14.target=void setGenre(Genre)
+comment2.target=Game()
+comment3.target=java.lang.String printPlatforms()
+comment4.params=rating
+comment4.target=void addRating(int)
+comment5.target=java.lang.String toString()
+comment6.params=obj
+comment6.target=boolean equals(java.lang.Object)
+comment7.target=java.lang.String getTitle()
+comment8.target=AgeRating getAgeRating()
+comment9.target=Platform[] getPlatforms()
+numComments=15

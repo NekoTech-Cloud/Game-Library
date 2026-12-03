@@ -23,25 +23,9 @@ public class Game
         this.platforms = platforms;
         this.genre = genre;
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     */
-    public String getTitle() {
-        return title;
-    }
     
-    public AgeRating getAgeRating() {
-        return ageRating;
-    }
-    
-    public Platform[] getPlatforms() {
-         return platforms;
-    }
-    
-    public Genre getGenre() {
-        return genre;
+    public Game() {
+        
     }
     
     public String printPlatforms() {
@@ -75,5 +59,37 @@ public class Game
     public boolean equals(Object obj) {
         //Temporary, to be written later
         return false;
+    }
+    
+     public String getTitle() {
+        return title;
+    }
+    
+    public AgeRating getAgeRating() {
+        return ageRating;
+    }
+    
+    public Platform[] getPlatforms() {
+         return platforms;
+    }
+    
+    public Genre getGenre() {
+        return genre;
+    }
+    
+    public void setTitle(String title) {
+        this.title = title;
+    }
+    
+    public void setAgeRating(AgeRating agerRating) {
+        this.ageRating = ageRating;
+    }
+    
+    public void setPlatforms(Platform[] platforms) {
+        this.platforms = platforms;
+    }
+    
+    public void setGenre(Genre genre) {
+        this.genre = genre;
     }
 }

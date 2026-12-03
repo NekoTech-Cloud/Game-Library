@@ -15,5 +15,7 @@ public class GameTest
         System.out.println("Null platforms test result: [" + result + "]");
         
         System.out.println(nullPlatformsGame.toString());
-    }   
+    }
+    
+    
 }

@@ -13,10 +13,15 @@ public class MultiPlayer extends Game
     /**
      * Constructor for objects of class Multiplayer
      */
-    public MultiPlayer(String title, AgeRating ageRating, Platform[] platforms, Genre genres)
+    public MultiPlayer(String title, AgeRating ageRating, Platform[] platforms, Genre genres, String numOfPlayers)
     {
         super(title, ageRating, platforms, genres);
-        numOfPlayers = "1-4";
+        this.numOfPlayers = numOfPlayers;
+    }
+    
+    public MultiPlayer() 
+    {
+        
     }
 
     /**
@@ -35,5 +40,19 @@ public class MultiPlayer extends Game
                "Age Rating: " + ageRating + "\n" +
                "Platforms: " + printPlatforms() + "\n" + 
                "Number of Players: " + numOfPlayers;
+    }
+    
+    @Override
+    public boolean equals(Object obj) {
+        //Temporary, to be written later
+        return false;
+    }
+    
+    public String getNumOfPlayers() {
+        return numOfPlayers;
+    }
+    
+    public void setNumOfPlayers(String numOfPlayers) {
+        this.numOfPlayers = numOfPlayers;
     }
 }
