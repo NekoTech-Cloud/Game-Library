@@ -1,4 +1,5 @@
-
+import java.util.Objects;
+import java.util.Arrays;
 /**
  * Write a description of class Multiplayer here.
  *
@@ -45,7 +46,20 @@ public class MultiPlayer extends Game
     @Override
     public boolean equals(Object obj) {
         //Temporary, to be written later
-        return false;
+        //Checks if the obj instance is the same instance
+        if (this == obj) {
+            return true;
+        }
+        //Checks if obj is null or if obj is a different class
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+          }
+        MultiPlayer other = (MultiPlayer) obj;
+        return Objects.equals(title, other.title)
+                && Objects.equals(ageRating, other.ageRating)
+                && Objects.equals(genre, other.genre)
+                && Arrays.equals(platforms, other.platforms)
+                && Objects.equals(numOfPlayers, other.numOfPlayers);
     }
     
     public String getNumOfPlayers() {

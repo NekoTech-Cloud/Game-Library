@@ -36,7 +36,17 @@ public class GameLibrary
     
     public void listAllGames() 
     {
-        
+        for (Game game : library) {
+            System.out.println(game.title);
+        }
+    }
+    
+    public void listByGenre(Genre genre) {
+        for (Game game : library) {
+            if (game.genre.equals(genre)) {
+                System.out.println(game);
+            }
+        }
     }
     
     public ArrayList<Game> listTopRatedGames() 
@@ -51,5 +61,6 @@ public class GameLibrary
     public void addTestGames() {
         library.add(new Game("Minecraft", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE, Platform.MOBILE}, Genre.SANDBOX));
         library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
+        library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
     }
 }

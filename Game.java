@@ -14,7 +14,7 @@ public class Game
     protected AgeRating ageRating;
     
     protected Platform[] platforms;
-    protected ArrayList<Integer> ratings;
+    protected int rating;
     
     /**
      * Constructor for objects of class Game
@@ -46,7 +46,7 @@ public class Game
     }
     
     public void addRating(int rating) {
-        ratings.add(rating);
+        this.rating = rating;
     }
 
     @Override
