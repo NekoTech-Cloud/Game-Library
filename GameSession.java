@@ -48,4 +48,5 @@ public class GameSession
     public boolean isActive(){
         return isActive;
     }
+    
 }
