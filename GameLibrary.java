@@ -29,7 +29,9 @@ public class GameLibrary
      */
     public void printLibraryDetails()
     {
-        System.out.println(library);
+        for (Game game : library) {
+            System.out.println(game);
+        }
     }
     
     public void listAllGames() 

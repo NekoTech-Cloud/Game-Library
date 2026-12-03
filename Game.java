@@ -7,12 +7,12 @@ import java.util.ArrayList;
  */
 public class Game
 {
-    private String title;
-    private Genre genre;
-    private AgeRating ageRating;
+    protected String title;
+    protected Genre genre;
+    protected AgeRating ageRating;
     
-    private Platform[] platforms;
-    private ArrayList<Integer> ratings;
+    protected Platform[] platforms;
+    protected ArrayList<Integer> ratings;
     
     /**
      * Constructor for objects of class Game
@@ -49,10 +49,14 @@ public class Game
         if (platforms == null) {
             return platformString;
         }
-        for (Platform platform : platforms) {
-            platformString += platform + ", ";
+        for (int i = 0; i < platforms.length; i++) {
+            platformString += platforms[i];
+            //Checks if element is not the last in the list
+            if (i < platforms.length - 1) {
+                platformString += ", ";
+            }
         }
-        return platformString.trim();
+        return platformString;
     }
     
     public void addRating(int rating) {
@@ -61,6 +65,15 @@ public class Game
 
     @Override
     public String toString() {
-        return title + " | " + ageRating + " | " + printPlatforms() + " | " + genre;
+        return "|" + title + "|\n" +
+               "Genre: " + genre + "\n" +
+               "Age Rating: " + ageRating + "\n" +
+               "Platforms: " + printPlatforms();
+    }
+    
+    @Override
+    public boolean equals(Object obj) {
+        //Temporary, to be written later
+        return false;
     }
 }

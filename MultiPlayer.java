@@ -27,4 +27,13 @@ public class MultiPlayer extends Game
     {
         
     }
+    
+    @Override
+    public String toString() {
+        return "|" + title + "|\n" +
+               "Genre: " + genre + "\n" +
+               "Age Rating: " + ageRating + "\n" +
+               "Platforms: " + printPlatforms() + "\n" + 
+               "Number of Players: " + numOfPlayers;
+    }
 }
