@@ -45,6 +45,27 @@ public class GameLibrary
         for (Game game : library) {
             if (game.genre.equals(genre)) {
                 System.out.println(game);
+                System.out.println();
+            }
+        }
+    }
+    
+    public void listByAgeRatings(AgeRating ageRatings){
+        for (Game game: library){
+            if (game.getAgeRating().equals(ageRatings)){
+                System.out.println(game);
+                System.out.println();
+            }
+        }
+    }
+    
+    public void listByPlatform(Platform platform){
+        for (Game game: library){
+            for (Platform p: game.getPlatforms()){
+                if (p.equals(platform)){
+                    System.out.println(game);
+                    System.out.println();
+                }
             }
         }
     }
@@ -63,4 +84,6 @@ public class GameLibrary
         library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
     }
+    
+    
 }
