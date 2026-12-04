@@ -128,6 +128,11 @@ public class GameLibrary
         currentSession.start();
         gameSessions.add(currentSession);
     }
+    
+    public void stopGameSession(){
+        currentSession.stop();
+        currentSession = null;
+    }
 
     //Generic Getters
     public ArrayList<GameSession> getGameSessions(){
