@@ -95,6 +95,19 @@ public class GameLibrary
         }
     }
     
+    public Game findGame(String title) {
+        if (title == null) {
+            System.out.println("Please input a valid String");
+            return null;
+        }
+        for (Game game : library) {
+            if (game.getTitle().equals(title)) {
+                return game;
+            }
+        }
+        return null;
+    }
+    
     public void addGame(Game game) {
         library.add(game);
     }
@@ -104,6 +117,16 @@ public class GameLibrary
         library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("The Legend of Zelda: Breath of the Wild", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.ADVENTURE));
+    }
+    
+    //Game Session Methods
+    public void startGameSession(String title, String player) {
+        if (currentSession != null) {
+            currentSession.stop();
+        }
+        currentSession = new GameSession(findGame(title), player);
+        currentSession.start();
+        gameSessions.add(currentSession);
     }
 
     //Generic Getters
