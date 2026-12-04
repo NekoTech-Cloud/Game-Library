@@ -21,6 +21,10 @@ public class GameLibrary
         gameSessions = new ArrayList<>();
     }
 
+    public void main (String[] args) {
+        //Main Method for CLI
+    }
+    
     /**
      * An example of a method - replace this comment with your own
      *
