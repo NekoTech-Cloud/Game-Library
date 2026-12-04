@@ -39,4 +39,28 @@ public class GameSessionTest
     public void tearDown()
     {
     }
+
+
+
+    @Test
+    public void GameSessionTesting()
+    {
+        Game game1 = new Game("Minecraft", AgeRating.E10, new Platform[] {Platform.PC, Platform.CONSOLE, Platform.MOBILE}, Genre.SANDBOX);
+        Game game2 = new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE);
+        GameSession gameSess1 = new GameSession(game1, "Sharelle");
+        gameSess1.setStartTime(0);
+        gameSess1.setEndTime(65000);
+        assertEquals(65, gameSess1.getDurationSeconds());
+        assertEquals(1, gameSess1.getDurationMinutes());
+        assertEquals(false, gameSess1.equals(game2));
+        assertEquals("Sharelle played Minecraft for 1minutes.", gameSess1.toString());
+        assertEquals(false, gameSess1.isActive());
+        gameSess1.start();
+        assertEquals(true, gameSess1.isActive());
+        gameSess1.stop();
+        assertEquals(false, gameSess1.isActive());
+        assertEquals(game1, gameSess1.getGame());
+        assertEquals("Sharelle", gameSess1.getPlayer());
+    }
 }
+
