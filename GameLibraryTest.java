@@ -37,4 +37,15 @@ public class GameLibraryTest
     public void tearDown()
     {
     }
+
+    @Test
+    public void GameLibTest()
+    {
+        GameLibrary gameLibr1 = new GameLibrary();
+        gameLibr1.addTestGames();
+        gameLibr1.listByGenre(Genre.SANDBOX);
+        gameLibr1.startGameSession("Minecraft", "Sharelle");
+        gameLibr1.stopGameSession();
+        gameLibr1.printSessionLog();
+    }
 }
