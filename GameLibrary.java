@@ -33,15 +33,16 @@ public class GameLibrary
             System.out.println(game);
         }
     }
-    
+
     public void listAllGames() 
     {
         for (Game game : library) {
             System.out.println(game.title);
         }
     }
-    
+
     public void listByGenre(Genre genre) {
+        System.out.println("Games with " + genre + ": ");
         for (Game game : library) {
             if (game.genre.equals(genre)) {
                 System.out.println(game);
@@ -49,8 +50,9 @@ public class GameLibrary
             }
         }
     }
-    
+
     public void listByAgeRatings(AgeRating ageRatings){
+        System.out.println("Games with " + ageRatings + ": ");
         for (Game game: library){
             if (game.getAgeRating().equals(ageRatings)){
                 System.out.println(game);
@@ -58,8 +60,9 @@ public class GameLibrary
             }
         }
     }
-    
+
     public void listByPlatform(Platform platform){
+        System.out.println("Games on " + platform + ": ");
         for (Game game: library){
             for (Platform p: game.getPlatforms()){
                 if (p.equals(platform)){
@@ -69,44 +72,56 @@ public class GameLibrary
             }
         }
     }
-    
-    public ArrayList<Game> listTopRatedGames() 
+
+    public void listByRating(int rating) 
     {
-        return library; //Temp until coded
+        if (rating > 5 || rating < 1) {
+            System.out.println("Invalid rating. Please try again.");
+            return;
+        }
+        System.out.println("Games with " + rating + ": ");
+        System.out.println();
+        for (Game game: library){
+            if (game.rating == rating){
+                System.out.println(game);
+                System.out.println();
+            }
+        }
     }
-    
+
     public void addGame(Game game) {
         library.add(game);
     }
-    
+
     public void addTestGames() {
         library.add(new Game("Minecraft", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE, Platform.MOBILE}, Genre.SANDBOX));
         library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
+        library.add(new Game("The Legend of Zelda: Breath of the Wild", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.ADVENTURE));
     }
-    
+
     //Generic Getters
     public ArrayList<GameSession> getGameSessions(){
         return gameSessions;
     }
-    
+
     public GameSession getCurrentSession(){
         return currentSession;
     }
-    
+
     public ArrayList<Game> getLibrary(){
         return library;
     }
-    
+
     //Generic Setters
     public void setGameSessions(ArrayList<GameSession> gameSessions) {
         this.gameSessions = gameSessions;
     }
-    
+
     public void setGamesSession(GameSession currentSession) {
         this.currentSession = currentSession;
     }
-    
+
     public void setLibrary(ArrayList<Game> library) {
         this.library = library;
     }

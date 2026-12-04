@@ -45,7 +45,6 @@ public class MultiPlayer extends Game
     
     @Override
     public boolean equals(Object obj) {
-        //Temporary, to be written later
         //Checks if the obj instance is the same instance
         if (this == obj) {
             return true;
@@ -62,10 +61,12 @@ public class MultiPlayer extends Game
                 && Objects.equals(numOfPlayers, other.numOfPlayers);
     }
     
+    //Generic Setter
     public String getNumOfPlayers() {
         return numOfPlayers;
     }
     
+    //Generic Getter
     public void setNumOfPlayers(String numOfPlayers) {
         this.numOfPlayers = numOfPlayers;
     }

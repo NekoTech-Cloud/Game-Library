@@ -62,10 +62,12 @@ public class MMO extends Game
                 && Objects.equals(server, other.server);
     }
     
+    //Generic Getter
     public String getServer() {
         return server;
     }
     
+    //Generic Setter
     public void setServer(String server) {
         this.server = server;
     }
