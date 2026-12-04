@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Scanner;
 /**
  * Write a description of class GameLibrary here.
  *
@@ -11,6 +12,7 @@ public class GameLibrary
     private ArrayList<Game> library;
     private ArrayList<GameSession> gameSessions;
     private GameSession currentSession;
+    private Scanner scan;
 
     /**
      * Constructor for objects of class GameLibrary
@@ -19,10 +21,13 @@ public class GameLibrary
     {
         library = new ArrayList<>();
         gameSessions = new ArrayList<>();
+        scan = new Scanner(System.in);
     }
 
     public void main (String[] args) {
         //Main Method for CLI
+        //Print numerical options, numbers per methods/options
+        //Print ID / Index per each Game - and have user use index for actions
     }
     
     /**
