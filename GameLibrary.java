@@ -75,6 +75,12 @@ public class GameLibrary
         return library; //Temp until coded
     }
     
+    public void printSessionLog(){
+        for (GameSession sessions: gameSessions){
+            System.out.println(sessions);
+        }
+    }
+    
     public void addGame(Game game) {
         library.add(game);
     }
