@@ -29,7 +29,7 @@ public class GameSessionTest
     public void setUp()
     {
     }
-
+    
     /**
      * Tears down the test fixture.
      *

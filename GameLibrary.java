@@ -85,5 +85,29 @@ public class GameLibrary
         library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
     }
     
+    //Generic Getters
+    public ArrayList<GameSession> getGameSessions(){
+        return gameSessions;
+    }
     
+    public GameSession getCurrentSession(){
+        return currentSession;
+    }
+    
+    public ArrayList<Game> getLibrary(){
+        return library;
+    }
+    
+    //Generic Setters
+    public void setGameSessions(ArrayList<GameSession> gameSessions) {
+        this.gameSessions = gameSessions;
+    }
+    
+    public void setGamesSession(GameSession currentSession) {
+        this.currentSession = currentSession;
+    }
+    
+    public void setLibrary(ArrayList<Game> library) {
+        this.library = library;
+    }
 }

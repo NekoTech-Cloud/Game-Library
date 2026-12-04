@@ -74,6 +74,8 @@ public class Game
                 && Arrays.equals(platforms, other.platforms);
     }
     
+    //Generic Getters
+    
      public String getTitle() {
         return title;
     }
@@ -89,6 +91,8 @@ public class Game
     public Genre getGenre() {
         return genre;
     }
+    
+    //Generic Setters
     
     public void setTitle(String title) {
         this.title = title;
