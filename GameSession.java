@@ -1,4 +1,4 @@
-
+import java.util.Objects;
 /**
  * Write a description of class Session here.
  *
@@ -35,8 +35,26 @@ public class GameSession
         System.out.println(player + " stopped playing " + game.getTitle());
     }
     
+    @Override
     public String toString(){
         return player + " played " + game.getTitle() + " for " + getDurationMinutes() + "minutes.";
+    }
+   
+    @Override
+    public boolean equals(Object obj) {
+        //Checks if the obj instance is the same instance
+        if (this == obj) {
+            return true;
+        }
+        //Checks if obj is null or if obj is a different class
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+          }
+        GameSession other = (GameSession) obj;
+        return Objects.equals(game, other.game)
+                && Objects.equals(player, other.player)
+                && Objects.equals(startTime, other.startTime)
+                && Objects.equals(endTime, other.endTime);
     }
     
     public boolean isActive(){
