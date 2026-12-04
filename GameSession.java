@@ -26,15 +26,31 @@ public class GameSession
     public void start(){
         startTime = System.currentTimeMillis();
         isActive = true;
+        System.out.println(player + " started playing " + game.getTitle());
     }
 
     public void stop(){
         endTime = System.currentTimeMillis();
         isActive = false;
+        System.out.println(player + " stopped playing " + game.getTitle());
+    }
+    
+    public String toString(){
+        return player + " played " + game.getTitle() + " for " + getDurationMinutes() + "minutes.";
+    }
+    
+    public boolean isActive(){
+        return isActive;
     }
 
+    //Getter methods
+    
     public long getDurationSeconds(){
         return (endTime - startTime) / 1000;
+    }
+    
+    public long getDurationMinutes(){
+        return getDurationSeconds() / 60;
     }
 
     public Game getGame(){
@@ -44,9 +60,22 @@ public class GameSession
     public String getPlayer(){
         return player;
     }
-
-    public boolean isActive(){
-        return isActive;
+    
+    // Setter Methods
+    
+    public void setStartTime(long startTime){
+        this.startTime = startTime;
     }
     
+    public void setEndTime(long endTime){
+        this.endTime = endTime;
+    }
+
+    public void setGame(Game game){
+        this.game = game;
+    }
+
+    public void setPlayer(String player){
+        this.player = player;
+    }
 }

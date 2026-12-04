@@ -88,7 +88,17 @@ public class GameLibrary
             }
         }
     }
+<<<<<<< HEAD
 
+=======
+    
+    public void printSessionLog(){
+        for (GameSession sessions: gameSessions){
+            System.out.println(sessions);
+        }
+    }
+    
+>>>>>>> 2c826f7e440f83a71506bee7ce6c4e08723ab61b
     public void addGame(Game game) {
         library.add(game);
     }
