@@ -22,8 +22,9 @@ public class Main
         GameLibrary library = new GameLibrary(); //Create Library Object
         library.addTestGames(); //Add initial games
         
-        //Welcome or Initial Message
+        //Initial Message
         System.out.println("Welcome to the Game Library.");
+        
         //Main Loop
         while (!quit) {
             printMenu();
@@ -79,10 +80,10 @@ public class Main
                     break;
             }
         }
-        //Main Menu
     }
     
     public static void printMenu() {
+        //Main Menu for Loop
         System.out.println("======================" + "\n" +
                        "1 - See Game Library." + "\n" +
                        "2 - List All Games." + "\n" +
@@ -96,9 +97,6 @@ public class Main
                        "0 - Quit" + "\n" +
                        "======================" + "\n" );
         
-        //Menu for loop
-        //Main Method for CLI
-        //Print numerical options, numbers per methods/options
         //Print ID / Index per each Game - and have user use index for actions
         //Thinking of breaking "filters" into its own thing like List Games by Filter
     }
