@@ -30,7 +30,7 @@ public class GameLibrary
     public void printLibraryDetails()
     {
         for (Game game : library) {
-            System.out.println(game);
+            System.out.println(game + "\n");
         }
     }
 
@@ -42,7 +42,7 @@ public class GameLibrary
     }
 
     public void listByGenre(Genre genre) {
-        System.out.println("Games with " + genre + ": ");
+        System.out.println("\n" + "Games with " + genre + ": ");
         for (Game game : library) {
             if (game.genre.equals(genre)) {
                 System.out.println(game);
@@ -52,7 +52,7 @@ public class GameLibrary
     }
 
     public void listByAgeRatings(AgeRating ageRatings){
-        System.out.println("Games with " + ageRatings + ": ");
+        System.out.println("\n" + "Games with " + ageRatings + ": ");
         for (Game game: library){
             if (game.getAgeRating().equals(ageRatings)){
                 System.out.println(game);
@@ -62,7 +62,7 @@ public class GameLibrary
     }
 
     public void listByPlatform(Platform platform){
-        System.out.println("Games on " + platform + ": ");
+        System.out.println("\n" + "Games on " + platform + ": ");
         for (Game game: library){
             for (Platform p: game.getPlatforms()){
                 if (p.equals(platform)){
@@ -76,10 +76,10 @@ public class GameLibrary
     public void listByRating(int rating) 
     {
         if (rating > 5 || rating < 1) {
-            System.out.println("Invalid rating. Please try again.");
+            System.out.println("\n" + "Invalid rating. Please try again.");
             return;
         }
-        System.out.println("Games with " + rating + ": ");
+        System.out.println("\n" + "Games with " + rating + ": ");
         System.out.println();
         for (Game game: library){
             if (game.rating == rating){
@@ -97,7 +97,7 @@ public class GameLibrary
     
     public Game findGame(String title) {
         if (title == null) {
-            System.out.println("Please input a valid String");
+            System.out.println("\n" + "Please input a valid String");
             return null;
         }
         for (Game game : library) {
