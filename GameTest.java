@@ -48,4 +48,20 @@ public class GameTest
         assertEquals(Genre.SANDBOX, game1.getGenre());
         assertArrayEquals(new Platform[]{Platform.PC, Platform.CONSOLE}, game1.getPlatforms());
     }
+    
+    @Test
+    public void GameEquals() 
+    {
+        Game game1 = new Game("Minecraft", AgeRating.E10, new Platform[]{Platform.PC,Platform.CONSOLE}, Genre.SANDBOX);
+        Game game2 = new Game("Minecraft", AgeRating.E10, new Platform[]{Platform.PC,Platform.CONSOLE}, Genre.SANDBOX);
+        assertEquals(game1.printPlatforms(), game2.printPlatforms());
+        assertEquals(game1, game2);
+    }
+    
+    @Test
+    public void PrintPlatformsNull() 
+    {
+        Game game1 = new Game(null, null, null, null);
+        assertEquals("", game1.printPlatforms());
+    }
 }
