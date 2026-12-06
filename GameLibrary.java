@@ -90,6 +90,9 @@ public class GameLibrary
     }
 
     public void printSessionLog(){
+        System.out.println("Session Log");
+        System.out.println();
+        
         for (GameSession sessions: gameSessions){
             System.out.println(sessions);
         }

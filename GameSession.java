@@ -37,7 +37,7 @@ public class GameSession
     
     @Override
     public String toString(){
-        return player + " played " + game.getTitle() + " for " + getDurationMinutes() + "minutes.";
+        return player + " - " + game.getTitle() + " - " + getDurationMinutes() + " minutes.";
     }
    
     @Override
