@@ -120,6 +120,15 @@ public class GameLibrary
         library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("The Legend of Zelda: Breath of the Wild", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.ADVENTURE));
+        
+        gameSessions.add(new GameSession(findGame("Minecraft"), "Sharelle", 65 ));
+        gameSessions.add(new GameSession(findGame("Minecraft"), "Maxim", 37 ));
+        gameSessions.add(new GameSession(findGame("Stray"), "Elle", 55 ));
+        gameSessions.add(new GameSession(findGame("The Legend of Zelda: Breath of the Wild"), "John", 120 ));
+        gameSessions.add(new GameSession(findGame("Minecraft"), "Vien", 45 ));
+        gameSessions.add(new GameSession(findGame("Stray"), "Maxim", 78 ));
+        gameSessions.add(new GameSession(findGame("The Legend of Zelda: Breath of the Wild"), "Maxim", 105 ));
+        
     }
     
     //Game Session Methods
