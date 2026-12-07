@@ -20,7 +20,15 @@ public class GameSession
     {
         this.game = game;
         this.player = player;
-        isActive = false;
+        this.isActive = false;
+    }
+    
+    public GameSession(Game game, String player, int durationMinutes){
+        this.game = game;
+        this.player = player;
+        this.endTime = System.currentTimeMillis();
+        this.startTime = this.endTime - (durationMinutes * 60000);
+        this.isActive = false;
     }
 
     public void start(){
