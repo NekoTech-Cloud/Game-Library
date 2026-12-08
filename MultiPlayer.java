@@ -25,13 +25,9 @@ public class MultiPlayer extends Game
         
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     */
-    public void sampleMethod(int y)
-    {
-        
+    @Override
+    public String getSessionMessage(String player){
+        return player + " joined a multiplayer lobby in " + title + " for " + numOfPlayers + " players.";
     }
     
     @Override

@@ -65,13 +65,18 @@ public class Game
         }
         return averageRating / ratings.size();
     }
+    
+    public String getSessionMessage(String player){
+        return player + " started playing " + title + ".";
+    }
 
     @Override
     public String toString() {
         return "|" + title + "|\n" +
                "Genre: " + genre + "\n" +
                "Age Rating: " + ageRating + "\n" +
-               "Platforms: " + printPlatforms();
+               "Platforms: " + printPlatforms() + "\n" +
+               "Rating: " + getAverageRating() + " stars ";
     }
     
     @Override

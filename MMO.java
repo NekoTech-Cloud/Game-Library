@@ -24,15 +24,9 @@ public class MMO extends Game
     
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public void sampleMethod(int y)
-    {
-        
+    @Override
+    public String getSessionMessage(String player){
+        return player + " started playing " + title + " on server: " + server + ".";
     }
     
     @Override

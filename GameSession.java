@@ -34,7 +34,7 @@ public class GameSession
     public void start(){
         startTime = System.currentTimeMillis();
         isActive = true;
-        System.out.println(player + " started playing " + game.getTitle());
+        System.out.println(game.getSessionMessage(player));
     }
 
     public void stop(){
