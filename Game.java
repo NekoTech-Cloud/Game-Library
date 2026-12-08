@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.Objects;
 import java.util.Arrays;
 /**
@@ -14,7 +15,7 @@ public class Game
     protected AgeRating ageRating;
     
     protected Platform[] platforms;
-    protected ArrayList<Integer> ratings;
+    protected HashMap<String, Integer> ratings;
     
     /**
      * Constructor for objects of class Game
@@ -24,7 +25,7 @@ public class Game
         this.ageRating = ageRating;
         this.platforms = platforms;
         this.genre = genre;
-        ratings = new ArrayList<>();
+        ratings = new HashMap<>();
     }
     
     public Game() {
@@ -46,14 +47,14 @@ public class Game
         return platformString;
     }
     
-    public void addRating(int rating) {
-        ratings.add(rating);
+    public void addRating(String player, int rating) {
+        ratings.put(player, rating);
     }
     
     public int getAverageRating() {
         //Returns the average of all user ratings
         int averageRating = 0;
-        for (Integer rating : ratings) {
+        for (Integer rating : ratings.values()) {
             averageRating += rating;
         }
         return averageRating / ratings.size();
@@ -102,7 +103,7 @@ public class Game
         return genre;
     }
     
-    public ArrayList<Integer> getRatings() {
+    public HashMap<String, Integer> getRatings() {
         return ratings;
     }
     

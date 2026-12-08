@@ -116,6 +116,10 @@ public class GameLibrary
         return null;
     }
     
+    public Game findGame(int id) {
+        return library.get(id);
+    }
+    
     public void addGame(Game game) {
         library.add(game);
     }
@@ -127,6 +131,7 @@ public class GameLibrary
         library.add(new Game("The Legend of Zelda: Breath of the Wild", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new MMO("Final Fantasy XIV", AgeRating.T, new Platform[]{Platform.PC}, Genre.RPG, "NA"));
         library.add(new MultiPlayer("Slay the Spire 2", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.STRATEGY, "1-4"));
+        library.add(new Game("Dragon Age: Origins", AgeRating.M, new Platform[]{Platform.CONSOLE, Platform.PC}, Genre.RPG));
         
         
         gameSessions.add(new GameSession(findGame("Minecraft"), "Sharelle", 65 ));

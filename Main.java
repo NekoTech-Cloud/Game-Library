@@ -42,7 +42,7 @@ public class Main
                 case "3": //Get Game Details by ID.
                     while (true) {
                         System.out.println("\n" + "Please input a game ID." + "\n");
-                        userInput = scan.nextLine(); 
+                        userInput = scan.nextLine();
                         try {
                             int gameId = Integer.parseInt(userInput);
                             library.getGameDetails(gameId);
@@ -58,6 +58,44 @@ public class Main
                     break;
 
                 case "4": //Rate Game
+                    library.listAllGames();
+                    while(true) {
+                        System.out.println("\n" + "Please input the ID of the game you wish to rate.");
+                        userInput = scan.nextLine();
+                        try {
+                            int gameId = Integer.parseInt(userInput);
+                            library.getGameDetails(gameId);
+                            System.out.println("\n" + "Please input your name.");
+                            String player = scan.nextLine();
+                            while (true) {
+                                System.out.println("\n" + "Please input the rating (1-5).");
+                                try {
+                                    userInput = scan.nextLine();
+                                    int rating = Integer.parseInt(userInput);
+                                    if (rating < 1 || rating > 5) {
+                                        System.out.println("Please input a number within the range.");
+                                    } else {
+                                        library.findGame(gameId).addRating(player, rating);
+                                        break;
+                                    }
+                                } catch (IndexOutOfBoundsException e) {
+                                    //Invalid number
+                                    System.out.println("Invalid ID. Please try again.");
+                                } catch (NumberFormatException e) {
+                                    //Invalid input
+                                     System.out.println("Invalid. Please input a number.");
+                                }
+                            } 
+                            break;
+                        } catch (IndexOutOfBoundsException e) {
+                            //Invalid number
+                            System.out.println("Invalid ID. Please try again.");
+                        } catch (NumberFormatException e) {
+                            //Invalid input
+                             System.out.println("Invalid. Please input a number.");
+                        } 
+                        break;
+                    }
                     break;
 
                 case "5": //List Games by Genre
@@ -156,5 +194,5 @@ public class Main
         //Print ID / Index per each Game - and have user use index for actions
         //Thinking of breaking "filters" into its own thing like List Games by Filter
         //Thinking of putting sessions into its own section, to leave room for "Print Game Details"
-    } 
+    }
 }
