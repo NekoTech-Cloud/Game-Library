@@ -1,0 +1,10 @@
+#BlueJ class context
+#Mon Dec 07 21:12:53 EST 2026
+comment0.target=Main
+comment0.text=\r\n Write a description of class Main here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=Main()
+comment1.text=\r\n Constructor for objects of class Main\r\n
+comment2.params=args
+comment2.target=void main(java.lang.String[])
+comment3.target=void printMenu()
+numComments=4

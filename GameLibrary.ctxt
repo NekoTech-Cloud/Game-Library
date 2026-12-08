@@ -1,14 +1,36 @@
 #BlueJ class context
-#Thu Dec 03 09:36:25 EST 2026
+#Mon Dec 07 21:12:53 EST 2026
 comment0.target=GameLibrary
 comment0.text=\r\n Write a description of class GameLibrary here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
 comment1.target=GameLibrary()
 comment1.text=\r\n Constructor for objects of class GameLibrary\r\n
+comment10.params=game
+comment10.target=void addGame(Game)
+comment11.target=void addTestGames()
+comment12.params=title player
+comment12.target=void startGameSession(java.lang.String, java.lang.String)
+comment13.target=void stopGameSession()
+comment14.target=java.util.ArrayList getGameSessions()
+comment15.target=GameSession getCurrentSession()
+comment16.target=java.util.ArrayList getLibrary()
+comment17.params=gameSessions
+comment17.target=void setGameSessions(java.util.ArrayList)
+comment18.params=currentSession
+comment18.target=void setGamesSession(GameSession)
+comment19.params=library
+comment19.target=void setLibrary(java.util.ArrayList)
 comment2.target=void printLibraryDetails()
 comment2.text=\r\n An example of a method - replace this comment with your own\r\n\r\n @param  y  a sample parameter for a method\r\n @return    the sum of x and y\r\n
 comment3.target=void listAllGames()
-comment4.target=java.util.ArrayList listTopRatedGames()
-comment5.params=game
-comment5.target=void addGame(Game)
-comment6.target=void addTestGames()
-numComments=7
+comment4.params=genre
+comment4.target=void listByGenre(Genre)
+comment5.params=ageRatings
+comment5.target=void listByAgeRatings(AgeRating)
+comment6.params=platform
+comment6.target=void listByPlatform(Platform)
+comment7.params=rating
+comment7.target=void listByRating(int)
+comment8.target=void printSessionLog()
+comment9.params=title
+comment9.target=Game findGame(java.lang.String)
+numComments=20

@@ -120,6 +120,9 @@ public class GameLibrary
         library.add(new Game("Hollow Knight: Silksong", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("Stray", AgeRating.E10, new Platform[]{Platform.PC, Platform.CONSOLE}, Genre.ADVENTURE));
         library.add(new Game("The Legend of Zelda: Breath of the Wild", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.ADVENTURE));
+        library.add(new MMO("Final Fantasy XIV", AgeRating.T, new Platform[]{Platform.PC}, Genre.RPG, "NA"));
+        library.add(new MultiPlayer("Slay the Spire 2", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.STRATEGY, "1-4"));
+        
         
         gameSessions.add(new GameSession(findGame("Minecraft"), "Sharelle", 65 ));
         gameSessions.add(new GameSession(findGame("Minecraft"), "Maxim", 37 ));

@@ -30,6 +30,7 @@ public class Main
             printMenu();
             String userInput = scan.nextLine();
             switch (userInput) {
+                
                 case "1": //Print Library
                     library.printLibraryDetails();
                     break;
@@ -39,24 +40,52 @@ public class Main
                     break;
 
                 case "3": //List Games by Genre
-                    System.out.println("\n" + "Please input a genre in all caps (Ex: ADVENTURE, RPG)");
-                    userInput = scan.nextLine(); //Make this more reliable, for tampering
-                    Genre genre = Genre.valueOf(userInput);
-                    library.listByGenre(genre);
+                    boolean found = false; //Used further for validation loops
+                    while (!found) {
+                        System.out.println("\n" + "Please input a genre in all caps." +
+                                           "\n" + "Choices: ADVENTURE, HORROR, ACTION, STRATEGY, SURVIVAL, RPG, SANDBOX, PLATFORMER.");
+                        userInput = scan.nextLine(); 
+                        try {
+                            Genre genre = Genre.valueOf(userInput);
+                            found = true;
+                            library.listByGenre(genre);
+                        } catch (IllegalArgumentException e) {
+                            //No matching enum found
+                            System.out.println("Invalid. Please try again.");
+                        }
+                    }
                     break;
 
                 case "4": //List Games by Age Ratings
-                    System.out.println("\n" + "Please input an ERSB Rating in all caps (Choices: E, E10, T, M, AO, RP)");
-                    userInput = scan.nextLine(); //Make this more reliable, for tampering
-                    AgeRating ageRating = AgeRating.valueOf(userInput);
-                    library.listByAgeRatings(ageRating);
+                    found = false;
+                    while (!found) {
+                        System.out.println("\n" + "Please input an ERSB Rating in all caps.(Choices: E, E10, T, M, AO, RP)");
+                        userInput = scan.nextLine();
+                        try {
+                            AgeRating ageRating = AgeRating.valueOf(userInput);
+                            found = true;
+                            library.listByAgeRatings(ageRating);
+                        } catch (IllegalArgumentException e) {
+                            //No matching enum found
+                            System.out.println("Invalid. Please try again.");
+                        }
+                    }
                     break;
 
                 case "5": //List Games by Platform
-                    System.out.println("\n" + "Please input a platform in all caps (Choices: PC, MOBILE, CONSOLE)");
-                    userInput = scan.nextLine(); //Make this more reliable, for tampering
-                    Platform platform = Platform.valueOf(userInput);
-                    library.listByPlatform(platform);
+                    found = false;
+                    while (!found) {
+                        System.out.println("\n" + "Please input a platform in all caps (Choices: PC, MOBILE, CONSOLE)");
+                        userInput = scan.nextLine();
+                        try {
+                            Platform platform = Platform.valueOf(userInput);
+                            found = false;
+                            library.listByPlatform(platform);
+                        } catch (IllegalArgumentException e) {
+                            //No matching enum found
+                            System.out.println("Invalid. Please try again.");
+                        }
+                    }
                     break;
 
                 case "6": //List Games by User Ratings
@@ -69,6 +98,7 @@ public class Main
                     String player = scan.nextLine();
                     library.startGameSession(title, player);
                     break;
+                    
                 case "8": //End Game Session
                     library.stopGameSession();
                     break;
@@ -105,6 +135,6 @@ public class Main
 
         //Print ID / Index per each Game - and have user use index for actions
         //Thinking of breaking "filters" into its own thing like List Games by Filter
-    }
-
+        //Thinking of putting sessions into its own section, to leave room for "Print Game Details"
+    } 
 }
