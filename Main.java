@@ -145,6 +145,25 @@ public class Main
                     break; 
                     
                 case "8": //See Games by User Ratings.
+                    while (true) {
+                        System.out.println("\n" + "Please input a rating within the range (1 - 5)");
+                        userInput = scan.nextLine();
+                        try {
+                            int rating = Integer.parseInt(userInput);
+                            if (rating < 1 || rating > 5) {
+                                System.out.println("Please input a number within the range.");
+                            } else {
+                                library.listByRating(rating);
+                                break;
+                            }
+                        } catch (IndexOutOfBoundsException e) {
+                            //Invalid number
+                            System.out.println("Invalid ID. Please try again.");
+                        } catch (NumberFormatException e) {
+                            //Invalid input
+                             System.out.println("Invalid. Please input a number.");
+                        }
+                    }
                     break;
 
                 case "9": //Start Game Session

@@ -53,6 +53,7 @@ public class Game
     
     public int getAverageRating() {
         //Returns the average of all user ratings
+        //Currently Bugged
         int averageRating = 0;
         for (Integer rating : ratings.values()) {
             averageRating += rating;

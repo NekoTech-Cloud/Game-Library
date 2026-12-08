@@ -142,6 +142,8 @@ public class GameLibrary
         gameSessions.add(new GameSession(findGame("Stray"), "Maxim", 78 ));
         gameSessions.add(new GameSession(findGame("The Legend of Zelda: Breath of the Wild"), "Maxim", 105 ));
         
+        library.get(3).addRating("Max", 5);
+        library.get(3).addRating("ZeldaHater", 1);
     }
     
     //Game Session Methods
