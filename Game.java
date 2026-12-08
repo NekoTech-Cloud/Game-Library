@@ -54,8 +54,13 @@ public class Game
     public int getAverageRating() {
         //Returns the average of all user ratings
         //Currently Bugged
+        //Checks if the collection is empty
+        if (ratings == null || ratings.isEmpty()){
+            return 0;
+        }
+        
         int averageRating = 0;
-        for (Integer rating : ratings.values()) {
+        for (int rating : ratings.values()) {
             averageRating += rating;
         }
         return averageRating / ratings.size();

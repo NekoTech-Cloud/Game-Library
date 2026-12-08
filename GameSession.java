@@ -22,7 +22,7 @@ public class GameSession
         this.player = player;
         this.isActive = false;
     }
-    
+
     public GameSession(Game game, String player, int durationMinutes){
         this.game = game;
         this.player = player;
@@ -42,12 +42,12 @@ public class GameSession
         isActive = false;
         System.out.println(player + " stopped playing " + game.getTitle());
     }
-    
+
     @Override
     public String toString(){
         return player + " - " + game.getTitle() + " - " + getDurationMinutes() + " minutes.";
     }
-   
+
     @Override
     public boolean equals(Object obj) {
         //Checks if the obj instance is the same instance
@@ -57,24 +57,24 @@ public class GameSession
         //Checks if obj is null or if obj is a different class
         if (obj == null || getClass() != obj.getClass()) {
             return false;
-          }
+        }
         GameSession other = (GameSession) obj;
         return Objects.equals(game, other.game)
-                && Objects.equals(player, other.player)
-                && Objects.equals(startTime, other.startTime)
-                && Objects.equals(endTime, other.endTime);
+        && Objects.equals(player, other.player)
+        && Objects.equals(startTime, other.startTime)
+        && Objects.equals(endTime, other.endTime);
     }
-    
+
     public boolean isActive(){
         return isActive;
     }
 
     //Getter methods
-    
+
     public long getDurationSeconds(){
         return (endTime - startTime) / 1000;
     }
-    
+
     public long getDurationMinutes(){
         return getDurationSeconds() / 60;
     }
@@ -86,13 +86,13 @@ public class GameSession
     public String getPlayer(){
         return player;
     }
-    
+
     // Setter Methods
-    
+
     public void setStartTime(long startTime){
         this.startTime = startTime;
     }
-    
+
     public void setEndTime(long endTime){
         this.endTime = endTime;
     }

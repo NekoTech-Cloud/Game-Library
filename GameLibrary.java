@@ -83,7 +83,7 @@ public class GameLibrary
             System.out.println("\n" + "Invalid rating. Please try again.");
             return;
         }
-        System.out.println("\n" + "Games with " + rating + ": ");
+        System.out.println("\n" + "Games with " + rating + " star ratings: ");
         System.out.println();
         for (Game game: library){
             int gameRating = game.getAverageRating();
@@ -142,8 +142,30 @@ public class GameLibrary
         gameSessions.add(new GameSession(findGame("Stray"), "Maxim", 78 ));
         gameSessions.add(new GameSession(findGame("The Legend of Zelda: Breath of the Wild"), "Maxim", 105 ));
         
+        //Ratings for Zelda
         library.get(3).addRating("Max", 5);
-        library.get(3).addRating("ZeldaHater", 1);
+        library.get(3).addRating("ZeldaHater", 5);
+        library.get(3).addRating("Sharelle", 5);
+        library.get(3).addRating("John", 5);
+        
+        //Ratings for Minecraft
+        library.get(0).addRating("Max", 5);
+        library.get(0).addRating("ZeldaHater",4);
+        library.get(0).addRating("Sharelle", 2);
+        library.get(0).addRating("John", 1);
+        
+        //Ratings for Stray
+        library.get(2).addRating("Max", 4);
+        library.get(2).addRating("ZeldaHater", 3);
+        library.get(2).addRating("Sharelle", 3);
+        library.get(2).addRating("John", 4);
+        
+        //Ratings for Final Fantasy
+        //Ratings for Minecraft
+        library.get(4).addRating("Max", 4);
+        library.get(4).addRating("ZeldaHater", 4);
+        library.get(4).addRating("Sharelle", 4);
+        library.get(4).addRating("John", 4);
     }
     
     //Game Session Methods
