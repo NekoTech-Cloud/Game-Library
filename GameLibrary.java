@@ -29,16 +29,20 @@ public class GameLibrary
      */
     public void printLibraryDetails()
     {
-        for (Game game : library) {
-            System.out.println(game + "\n");
+        for (int i = 0; i < library.size(); i++) {
+            System.out.println("ID:" + i + " " + library.get(i) + "\n");
         }
     }
 
     public void listAllGames() 
     {
-        for (Game game : library) {
-            System.out.println(game.title);
+        for (int i = 0; i < library.size(); i++) {
+            System.out.println("ID:" + i + "| " + library.get(i).getTitle());
         }
+    }
+    
+    public void getGameDetails(int i) {
+        System.out.println(library.get(i));
     }
 
     public void listByGenre(Genre genre) {
@@ -82,7 +86,8 @@ public class GameLibrary
         System.out.println("\n" + "Games with " + rating + ": ");
         System.out.println();
         for (Game game: library){
-            if (game.rating == rating){
+            int gameRating = game.getAverageRating();
+            if (gameRating == rating){
                 System.out.println(game);
                 System.out.println();
             }

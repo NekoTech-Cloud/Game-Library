@@ -14,7 +14,7 @@ public class Game
     protected AgeRating ageRating;
     
     protected Platform[] platforms;
-    protected int rating;
+    protected ArrayList<Integer> ratings;
     
     /**
      * Constructor for objects of class Game
@@ -24,6 +24,7 @@ public class Game
         this.ageRating = ageRating;
         this.platforms = platforms;
         this.genre = genre;
+        ratings = new ArrayList<>();
     }
     
     public Game() {
@@ -46,7 +47,16 @@ public class Game
     }
     
     public void addRating(int rating) {
-        this.rating = rating;
+        ratings.add(rating);
+    }
+    
+    public int getAverageRating() {
+        //Returns the average of all user ratings
+        int averageRating = 0;
+        for (Integer rating : ratings) {
+            averageRating += rating;
+        }
+        return averageRating / ratings.size();
     }
 
     @Override
@@ -90,6 +100,10 @@ public class Game
     
     public Genre getGenre() {
         return genre;
+    }
+    
+    public ArrayList<Integer> getRatings() {
+        return ratings;
     }
     
     //Generic Setters
