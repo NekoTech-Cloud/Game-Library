@@ -44,7 +44,7 @@ public class GameLibraryTest
         GameLibrary gameLibr1 = new GameLibrary();
         gameLibr1.addTestGames();
         gameLibr1.listByGenre(Genre.SANDBOX);
-        gameLibr1.startGameSession("Minecraft", "Sharelle");
+        gameLibr1.startGameSession(0, "Sharelle");
         gameLibr1.stopGameSession();
         gameLibr1.printSessionLog();
     }
