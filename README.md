@@ -22,6 +22,8 @@ How to Run the Application:
 
 
 Menu Navigation:
+
+
 1 - **See Game Library**: Displays an overview of the games stored in the library.
 
 
