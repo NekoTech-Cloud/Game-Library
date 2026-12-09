@@ -51,9 +51,9 @@ public class Game
         ratings.put(player, rating);
     }
     
-    public int getAverageRating() {
+    public int getAverageRating() { 
         //Returns the average of all user ratings
-        //Currently Bugged
+        
         //Checks if the collection is empty
         if (ratings == null || ratings.isEmpty()){
             return 0;

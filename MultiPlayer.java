@@ -36,6 +36,7 @@ public class MultiPlayer extends Game
                "Genre: " + genre + "\n" +
                "Age Rating: " + ageRating + "\n" +
                "Platforms: " + printPlatforms() + "\n" + 
+               "Rating: " + getAverageRating() + " stars " + "\n" +
                "Number of Players: " + numOfPlayers;
     }
     

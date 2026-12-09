@@ -133,7 +133,7 @@ public class GameLibrary
         library.add(new MultiPlayer("Slay the Spire 2", AgeRating.E10, new Platform[]{Platform.CONSOLE}, Genre.STRATEGY, "1-4"));
         library.add(new Game("Dragon Age: Origins", AgeRating.M, new Platform[]{Platform.CONSOLE, Platform.PC}, Genre.RPG));
         
-        
+        //Game Sessions
         gameSessions.add(new GameSession(findGame("Minecraft"), "Sharelle", 65 ));
         gameSessions.add(new GameSession(findGame("Minecraft"), "Maxim", 37 ));
         gameSessions.add(new GameSession(findGame("Stray"), "Elle", 55 ));
@@ -144,36 +144,38 @@ public class GameLibrary
         
         //Ratings for Zelda
         library.get(3).addRating("Max", 5);
-        library.get(3).addRating("ZeldaHater", 5);
+        library.get(3).addRating("Oliver", 5);
         library.get(3).addRating("Sharelle", 5);
         library.get(3).addRating("John", 5);
         
         //Ratings for Minecraft
         library.get(0).addRating("Max", 5);
-        library.get(0).addRating("ZeldaHater",4);
+        library.get(0).addRating("Oliver",4);
         library.get(0).addRating("Sharelle", 2);
         library.get(0).addRating("John", 1);
         
         //Ratings for Stray
         library.get(2).addRating("Max", 4);
-        library.get(2).addRating("ZeldaHater", 3);
+        library.get(2).addRating("Oliver", 3);
         library.get(2).addRating("Sharelle", 3);
         library.get(2).addRating("John", 4);
         
         //Ratings for Final Fantasy
+        
+        
         //Ratings for Minecraft
         library.get(4).addRating("Max", 4);
-        library.get(4).addRating("ZeldaHater", 4);
+        library.get(4).addRating("Oliver", 4);
         library.get(4).addRating("Sharelle", 4);
         library.get(4).addRating("John", 4);
     }
     
     //Game Session Methods
-    public void startGameSession(String title, String player) {
+    public void startGameSession(int id, String player) {
         if (currentSession != null) {
             currentSession.stop();
         }
-        currentSession = new GameSession(findGame(title), player);
+        currentSession = new GameSession(findGame(id), player);
         currentSession.start();
         gameSessions.add(currentSession);
     }

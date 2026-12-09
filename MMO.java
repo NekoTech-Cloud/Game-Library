@@ -35,6 +35,7 @@ public class MMO extends Game
                "Genre: " + genre + "\n" +
                "Age Rating: " + ageRating + "\n" +
                "Platforms: " + printPlatforms() + "\n" + 
+               "Rating: " + getAverageRating() + " stars " + "\n" +
                "Server: " + server;
     }
     
